@@ -113,7 +113,7 @@ final GoRouter router = GoRouter(
             child: isLoggedIn
                 ? const DashboardPage()
                 : Scaffold(
-                    body: const Center(child: Text("Logged in to continue")),
+                    body: const Center(child: Text("Log in to continue")),
                   ),
           ),
         );
