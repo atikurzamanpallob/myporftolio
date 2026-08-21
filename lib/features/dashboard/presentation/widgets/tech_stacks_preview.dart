@@ -33,7 +33,7 @@ class _TechStacksPreviewState extends State<TechStacksPreview> {
   List<ProjectTechStack> selectedStacks = [];
   @override
   Widget build(BuildContext context) {
-    return SectionCard(
+    final content = SectionCard(
       title: widget.title,
       onAdd: widget.onAdd,
       child: Column(
@@ -175,5 +175,14 @@ class _TechStacksPreviewState extends State<TechStacksPreview> {
         ],
       ),
     );
+
+    if (widget.isSelection) {
+      return SingleChildScrollView(
+        scrollDirection: Axis.vertical,
+        child: content,
+      );
+    } else {
+      return content;
+    }
   }
 }

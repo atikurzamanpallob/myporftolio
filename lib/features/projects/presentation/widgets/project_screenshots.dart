@@ -148,7 +148,6 @@ class _ProjectScreenshotsState extends State<ProjectScreenshots> {
                                 ),
                                 initialPage: 0,
                                 enableInfiniteScroll: true,
-                                reverse: true,
                                 autoPlay: true,
                                 autoPlayInterval: Duration(seconds: 3),
                                 autoPlayAnimationDuration: Duration(
