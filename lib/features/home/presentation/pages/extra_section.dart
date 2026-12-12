@@ -30,7 +30,7 @@ class ExtraSection extends StatelessWidget {
         BlocBuilder<HomeBloc, HomeState>(
           builder: (context, state) {
             List<ContactInfo> contacts = [];
-            contacts = state.contacts ?? [];
+            contacts = state.contacts ?? contactList;
 
             return Row(
               mainAxisSize: MainAxisSize.min,
@@ -162,7 +162,7 @@ class _DownloadResumeButton extends StatelessWidget {
         cursor: SystemMouseCursors.click,
         child: GestureDetector(
           onTap: () {
-            HomeInfo? info = state.homeInfo;
+            HomeInfo? info = state.homeInfo??homeinfo;
             launchUrl(Uri.parse(info?.resumeUrl ?? ""));
           },
           child: Container(

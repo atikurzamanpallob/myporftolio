@@ -30,7 +30,7 @@ class AboutSection extends StatelessWidget {
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(8.r)),
           child: BlocBuilder<HomeBloc, HomeState>(
             builder: (context, state) {
-              final info = state.homeInfo;
+              final info = state.homeInfo??homeinfo;
 
               if (context.isMobile) {
                 return mobileView(context, info);
