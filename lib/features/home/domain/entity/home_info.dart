@@ -18,7 +18,7 @@ class HomeInfo {
 }
 
 
-const homeinfo=HomeInfo(
+var homeinfo=HomeInfo(
   
     id: 1,
     description: "I’m a Flutter developer with over 5.5+ years of experience building high-performance, visually appealing, and scalable cross-platform applications. I specialize in creating pixel-perfect UI, efficient state management, and seamless real-time features using Flutter and Dart. My expertise includes clean architecture, performance optimization, secure API integration, and handling complex app logic with isolates and background services. I’ve worked on diverse projects including eCommerce apps, SaaS platforms, and real-time chat applications.",
